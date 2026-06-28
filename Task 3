@@ -1,0 +1,34 @@
+package cls;
+public class BankingSystem {
+	String name;
+	int    accountnumber;
+	long  actualAmt=30000L;
+	public void bank(String name,long Accountnumber,long Balance,char key) {
+	if(key=='A') 
+	{
+		System.out.println("Enter deposit amount= "+Balance);
+		System.out.println("Actual deposit amount= "+actualAmt);
+		System.out.println("Total Amount= "+(Balance+actualAmt));
+			}
+	else if(key=='B')
+	{
+		System.out.println("Enter withdrawel amount= "+Balance);
+		System.out.println("Enter Actual amount= "+actualAmt);
+		System.out.println("Enter Total amount= "+(actualAmt-Balance));
+			}
+    else if(key=='C')
+		{
+		System.out.println("Total amount=total amount-withdrawel amount"+actualAmt);
+    	}
+     }
+	public static void main(String[] args) {
+		BankingSystem b=new BankingSystem();
+		BankingSystem b1=new BankingSystem();
+
+		System.out.println("Deposit Amount: Press A");
+	        b.bank("karthi", 584803401000L, 50000L,'A');
+	    System.out.println("Withdraw Amount: Press B");
+	        b1.bank("karthi", 584803401000L, 25000L,'B');
+	}
+
+}
